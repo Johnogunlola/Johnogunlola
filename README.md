@@ -25,7 +25,7 @@
 
 I am a Data Scientist and Machine Learning & AI Engineer. I design, validate and operationalise end-to-end machine learning and statistical modelling pipelines that turn complex datasets into reliable business and operational decisions.
 
-My work spans predictive modelling, time series forecasting, deep learning and explainable AI, with applications in retail, transportation, energy, healthcare and cybersecurity. I take particular care with data quality, feature engineering, realistic evaluation and model interpretability, so that performance metrics can be understood in the context of the decisions they inform. I build with reproducibility and deployment readiness in mind.
+My work spans predictive modelling, time series forecasting, deep learning and explainable AI, with applications in aviation, retail, energy, healthcare and cybersecurity. I take particular care with data quality, feature engineering, realistic evaluation and model interpretability, so that performance metrics can be understood in the context of the decisions they inform. I build with reproducibility and deployment readiness in mind.
 
 My background in air traffic safety systems engineering informs how I approach reliability, risk and real-world constraints in machine learning. I bring that perspective to both commercial data science and applied AI research.
 
