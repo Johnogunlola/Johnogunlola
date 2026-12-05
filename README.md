@@ -61,7 +61,8 @@ My background in air traffic safety systems engineering informs how I approach r
 | Design and Evaluation of a Hybrid CNN-Vision Transformer Architecture with Intrinsic and Concept-Based Explainability for Breast Cancer Diagnosis | IJERT Conference Proceedings, Jun 2026 | [DOI](https://doi.org/10.5281/zenodo.22892200) |
 | Evaluating Socio-Economic and Geopolitical Events Impact on UK Electricity Demand using Explainable AI | IJERT Conference Proceedings, Jun 2026 | [DOI](https://doi.org/10.5281/zenodo.22892145) |
 
-*ICCSDFAI = International Conference on Cybersecurity, Digital Forensics, and AI Applications. NISS = International Conference on Networking, Intelligent Systems & Security.*
+*ICCSDFAI = International Conference on Cybersecurity, Digital Forensics, and AI Applications. NISS = International Conference on Networking, Intelligent Systems & Security. IJERT = International Journal of Engineering Research and Technology (IJERT.ORG)
+*
 
 ---
 
