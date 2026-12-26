@@ -111,7 +111,7 @@ My background in air traffic safety systems engineering informs how I approach r
 
 | Role | Organisation | Period |
 |---|---|---|
-| **Data Scientist \| ML/AI Engineer** | 10Alytics, UK | Jun 2026 – Present |
+| **Data Scientist \| ML/AI Engineer** | 10Alytics, UK | Sept 2026 – Present |
 | **AI Graduate Researcher**, Research and Doctoral College | University of Greater Manchester (formerly University of Bolton), UK | Jan 2025 – Feb 2026 |
 | **Principal Air Traffic Safety Systems Engineer (ATSEP)** | Nigerian Airspace Management Agency (NAMA), Murtala Muhammed International Airport, Lagos | Jun 2015 – Dec 2026 |
 | **Network Field Engineer** (internship) | eStream Networks Limited, Nigeria | May 2009 – Sep 2009 |
